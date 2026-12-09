@@ -29,7 +29,7 @@ body:
     attributes:
       label: 项目链接
       description: GitHub、官网或文档地址
-      placeholder: 例如：https://github.com/dogxii/ZZULI.dev
+      placeholder: 例如：https://github.com/ZZULI-dev/web
     validations:
       required: true
 

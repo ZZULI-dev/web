@@ -22,6 +22,8 @@ https://zzuli.dev
 
 > 收录 ZZULI 开发者参与的开源项目、教程、工具和社区作品。
 
+- [ZZULI.dev Learn - CS 学习指南与互动路线图](https://github.com/ZZULI-dev/learn): 面向学生的从 0 到 1 计算机学习文档，内置 26 条可勾选进度的互动路线图与编辑器。 (@dogxii · Vue, TypeScript)
+
 - [SecToolKit - 网络安全工具索引](https://github.com/ProbiusOfficial/SecToolKit): 收录 CTF 和网络安全常用工具及文档的开源知识库。 (@ProbiusOfficial · Other)
 
 - [CTF-OS - CTF 比赛虚拟机](https://github.com/ProbiusOfficial/CTF-OS): 为 CTF 比赛封装的开箱即用虚拟机环境。 (@ProbiusOfficial · Other)

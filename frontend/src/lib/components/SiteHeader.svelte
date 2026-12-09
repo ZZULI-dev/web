@@ -2,6 +2,7 @@
 import { onDestroy } from 'svelte'
 import GlobalSearch from '$lib/components/GlobalSearch.svelte'
 import type { SearchItem } from '$lib/search'
+import { LEARN_URL } from '$lib/site'
 import { syncBrowserThemeColor, type ResolvedTheme, type ThemeMode } from '$lib/theme'
 
 type Props = {
@@ -139,6 +140,14 @@ function hideThemeTooltipSoon() {
 					项目
 				</a>
 			{/if}
+			<a
+				href={LEARN_URL}
+				target="_blank"
+				rel="noopener noreferrer"
+				class="rounded-full px-3 py-1.5 text-sm font-medium text-[#4b5563] hover:bg-[#eef2f7] dark:text-[#b6beca] dark:hover:bg-[#202631]"
+			>
+				学习
+			</a>
 			<div class="relative">
 				<button
 					type="button"

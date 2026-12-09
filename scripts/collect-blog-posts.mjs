@@ -12,7 +12,7 @@ const ALUMNI_PATH = path.join(ROOT_DIR, 'data', 'alumni.json')
 const OUTPUT_PATH = path.join(ROOT_DIR, 'data', 'blog-posts.json')
 
 const USER_AGENT =
-	'ZZULI.dev-blog-crawler/0.1 (+https://github.com/dogxii/ZZULI.dev)'
+	'ZZULI.dev-blog-crawler/0.1 (+https://github.com/ZZULI-dev/web)'
 const TIMEOUT_MS = Number(process.env.CRAWL_TIMEOUT_MS ?? 10000)
 const CONCURRENCY = Number(process.env.CRAWL_CONCURRENCY ?? 4)
 const POSTS_PER_SOURCE = Number(process.env.POSTS_PER_SOURCE ?? 0)

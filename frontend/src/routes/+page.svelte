@@ -35,9 +35,9 @@ const SIDEBAR_MEMBER_ROWS = 4
 const SIDEBAR_MEMBER_SLOTS = SIDEBAR_MEMBER_COLUMNS * SIDEBAR_MEMBER_ROWS
 const COPYRIGHT_YEAR = new Date().getFullYear()
 const SUBMIT_ALUMNI_URL =
-	'https://github.com/dogxii/ZZULI.dev/issues/new?template=submit-alumni.yml'
+	'https://github.com/ZZULI-dev/web/issues/new?template=submit-alumni.yml'
 const SUBMIT_PROJECT_URL =
-	'https://github.com/dogxii/ZZULI.dev/issues/new?template=submit-project.yml'
+	'https://github.com/ZZULI-dev/web/issues/new?template=submit-project.yml'
 const CONTACT_EMAIL = 'hi@dogxi.me'
 const HOME_TITLE = `${SITE_NAME} | ${SITE_TAGLINE}`
 const HOME_DESCRIPTION = SITE_DESCRIPTION
@@ -587,6 +587,26 @@ function sourceStatusLabel(status: string): string {
 			<section class="rounded-2xl bg-white overflow-hidden shadow-[0_1px_3px_rgba(31,35,40,0.08)] dark:bg-[#15191f] dark:shadow-[0_1px_3px_rgba(0,0,0,0.35)]">
 				<div>
 					<a
+						href="https://learn.zzuli.dev"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="flex items-center gap-3 px-3 py-2.5 hover:bg-[#f8fafc] sm:px-4 dark:hover:bg-[#1b2129]"
+					>
+						<div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-[#52a19e] dark:text-[#7ed1c7]">
+							<svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+								<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+							</svg>
+						</div>
+						<div class="min-w-0 flex-1">
+							<p class="text-sm font-medium">CS 学习指南</p>
+							<p class="text-xs text-[#6b7280] dark:text-[#9aa4b2]">learn.zzuli.dev · 26 条路线图</p>
+						</div>
+						<svg class="h-4 w-4 text-[#6b7280] dark:text-[#9aa4b2]" viewBox="0 0 16 16" fill="currentColor">
+							<path d="M6.22 3.22a.75.75 0 0 1 1.06 0l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.75.75 0 0 1-1.06-1.06L9.94 8 6.22 4.28a.75.75 0 0 1 0-1.06Z"></path>
+						</svg>
+					</a>
+
+					<a
 						href={REPOSITORY_URL}
 						target="_blank"
 						rel="noopener noreferrer"
@@ -597,7 +617,7 @@ function sourceStatusLabel(status: string): string {
 						</div>
 						<div class="min-w-0 flex-1">
 							<p class="text-sm font-medium">GitHub 仓库</p>
-							<p class="text-xs text-[#6b7280] dark:text-[#9aa4b2]">dogxii/ZZULI.dev</p>
+							<p class="text-xs text-[#6b7280] dark:text-[#9aa4b2]">ZZULI-dev/web</p>
 						</div>
 						<svg class="h-4 w-4 text-[#6b7280] dark:text-[#9aa4b2]" viewBox="0 0 16 16" fill="currentColor">
 							<path d="M6.22 3.22a.75.75 0 0 1 1.06 0l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.75.75 0 0 1-1.06-1.06L9.94 8 6.22 4.28a.75.75 0 0 1 0-1.06Z"></path>

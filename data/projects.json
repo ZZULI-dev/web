@@ -1,5 +1,16 @@
 [
 	{
+		"name": "ZZULI.dev Learn - CS 学习指南与互动路线图",
+		"url": "https://github.com/ZZULI-dev/learn",
+		"description": "面向学生的从 0 到 1 计算机学习文档，内置 26 条可勾选进度的互动路线图与编辑器。",
+		"author": {
+			"name": "Dogxi",
+			"github": "dogxii"
+		},
+		"languages": ["Vue", "TypeScript"],
+		"submittedAt": "2026-12-09"
+	},
+	{
 		"name": "SecToolKit - 网络安全工具索引",
 		"url": "https://github.com/ProbiusOfficial/SecToolKit",
 		"description": "收录 CTF 和网络安全常用工具及文档的开源知识库。",

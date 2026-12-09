@@ -145,7 +145,7 @@ function formatProjectDate(value: string | null): string {
 						/>
 					</label>
 					<a
-						href="https://github.com/dogxii/ZZULI.dev/issues/new?template=submit-project.yml"
+						href="https://github.com/ZZULI-dev/web/issues/new?template=submit-project.yml"
 						target="_blank"
 						rel="noopener noreferrer"
 						class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#eef6ff] text-[#0969da] hover:bg-[#ddf4ff] dark:bg-[#10233a] dark:text-[#7cc4ff] dark:hover:bg-[#17314f]"
