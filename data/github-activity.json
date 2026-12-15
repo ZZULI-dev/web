@@ -1,8 +1,8 @@
 {
-	"generatedAt": "2026-12-14T08:39:01.390Z",
+	"generatedAt": "2026-12-15T14:43:32.990Z",
 	"range": {
-		"from": "2025-12-08",
-		"to": "2026-12-13",
+		"from": "2025-12-09",
+		"to": "2026-12-14",
 		"recentDays": 7
 	},
 	"members": [
@@ -11,7 +11,7 @@
 			"name": "billionray",
 			"url": "https://github.com/billionray",
 			"avatar": "https://avatars.githubusercontent.com/u/12987201?u=18a6fab58cb7b78988880db0a3e9fa61fba8bd7a&v=4",
-			"latestDayContributions": 4,
+			"latestDayContributions": 0,
 			"recentContributions": 4,
 			"totalContributions": 24,
 			"calendar": {
@@ -381,7 +381,8 @@
 					0,
 					0,
 					0,
-					4
+					4,
+					0
 				]
 			},
 			"recentRepositories": [
@@ -444,7 +445,7 @@
 			"name": "空梦",
 			"url": "https://github.com/EmptyDreams",
 			"avatar": "https://avatars.githubusercontent.com/u/44894906?u=d56a271a246486d266de6864deded59d201676a4&v=4",
-			"latestDayContributions": 1,
+			"latestDayContributions": 0,
 			"recentContributions": 2,
 			"totalContributions": 304,
 			"calendar": {
@@ -814,7 +815,8 @@
 					0,
 					0,
 					1,
-					1
+					1,
+					0
 				]
 			},
 			"recentRepositories": [
@@ -881,7 +883,7 @@
 			"url": "https://github.com/LingNc",
 			"avatar": "https://avatars.githubusercontent.com/u/106763938?u=038b89f75c15d6114f7e131a0fb968ad0957301a&v=4",
 			"latestDayContributions": 0,
-			"recentContributions": 9,
+			"recentContributions": 8,
 			"totalContributions": 2392,
 			"calendar": {
 				"start": "2025-12-14",
@@ -1248,6 +1250,7 @@
 					3,
 					3,
 					2,
+					0,
 					0,
 					0,
 					0
@@ -1686,6 +1689,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -1752,9 +1756,9 @@
 			"name": "ShiYi",
 			"url": "https://github.com/ShiYioo",
 			"avatar": "https://avatars.githubusercontent.com/u/141152739?u=6e54f1be5b03e7b13cb1a18eb757b25eb2ab52e0&v=4",
-			"latestDayContributions": 0,
-			"recentContributions": 45,
-			"totalContributions": 1248,
+			"latestDayContributions": 6,
+			"recentContributions": 48,
+			"totalContributions": 1254,
 			"calendar": {
 				"start": "2025-12-14",
 				"counts": [
@@ -2122,7 +2126,8 @@
 					11,
 					7,
 					0,
-					0
+					0,
+					6
 				]
 			},
 			"recentRepositories": [
@@ -2558,6 +2563,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -2613,9 +2619,9 @@
 			"name": "探姬",
 			"url": "https://github.com/ProbiusOfficial",
 			"avatar": "https://avatars.githubusercontent.com/u/41804496?u=5b7779f83f12fed3959226be267625cf0952f1aa&v=4",
-			"latestDayContributions": 7,
-			"recentContributions": 62,
-			"totalContributions": 5627,
+			"latestDayContributions": 2,
+			"recentContributions": 61,
+			"totalContributions": 5629,
 			"calendar": {
 				"start": "2025-12-14",
 				"counts": [
@@ -2983,15 +2989,27 @@
 					3,
 					34,
 					11,
-					7
+					7,
+					2
 				]
 			},
 			"recentRepositories": [
 				{
+					"name": "logos",
+					"nameWithOwner": "ProbiusOfficial/logos",
+					"url": "https://github.com/ProbiusOfficial/logos",
+					"pushedAt": "2026-12-15T07:53:40Z",
+					"stars": 4,
+					"language": {
+						"name": "Go",
+						"color": "#00ADD8"
+					}
+				},
+				{
 					"name": "Hello-CTFtime",
 					"nameWithOwner": "ProbiusOfficial/Hello-CTFtime",
 					"url": "https://github.com/ProbiusOfficial/Hello-CTFtime",
-					"pushedAt": "2026-12-14T08:28:09Z",
+					"pushedAt": "2026-12-15T06:03:54Z",
 					"stars": 184,
 					"language": {
 						"name": "Python",
@@ -2999,25 +3017,25 @@
 					}
 				},
 				{
+					"name": "Hello-CTF",
+					"nameWithOwner": "ProbiusOfficial/Hello-CTF",
+					"url": "https://github.com/ProbiusOfficial/Hello-CTF",
+					"pushedAt": "2026-12-14T12:10:24Z",
+					"stars": 4343,
+					"language": {
+						"name": "HTML",
+						"color": "#e34c26"
+					}
+				},
+				{
 					"name": "pwnbox",
 					"nameWithOwner": "ProbiusOfficial/pwnbox",
 					"url": "https://github.com/ProbiusOfficial/pwnbox",
 					"pushedAt": "2026-12-14T07:58:05Z",
-					"stars": 37,
+					"stars": 45,
 					"language": {
 						"name": "Go",
 						"color": "#00ADD8"
-					}
-				},
-				{
-					"name": "Hello-CTF",
-					"nameWithOwner": "ProbiusOfficial/Hello-CTF",
-					"url": "https://github.com/ProbiusOfficial/Hello-CTF",
-					"pushedAt": "2026-12-13T11:26:08Z",
-					"stars": 4340,
-					"language": {
-						"name": "HTML",
-						"color": "#e34c26"
 					}
 				},
 				{
@@ -3025,19 +3043,11 @@
 					"nameWithOwner": "ProbiusOfficial/upload-labs-next",
 					"url": "https://github.com/ProbiusOfficial/upload-labs-next",
 					"pushedAt": "2026-12-13T01:46:53Z",
-					"stars": 24,
+					"stars": 27,
 					"language": {
 						"name": "Shell",
 						"color": "#89e051"
 					}
-				},
-				{
-					"name": "ProbiusOfficial",
-					"nameWithOwner": "ProbiusOfficial/ProbiusOfficial",
-					"url": "https://github.com/ProbiusOfficial/ProbiusOfficial",
-					"pushedAt": "2026-12-10T11:01:28Z",
-					"stars": 14,
-					"language": null
 				}
 			]
 		},
@@ -3416,6 +3426,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -3457,7 +3468,7 @@
 			"name": "Frex",
 			"url": "https://github.com/FrexCheat",
 			"avatar": "https://avatars.githubusercontent.com/u/155089079?u=a58aaf3fec4f94a1351e1a3fc519b482177afb45&v=4",
-			"latestDayContributions": 3,
+			"latestDayContributions": 0,
 			"recentContributions": 18,
 			"totalContributions": 415,
 			"calendar": {
@@ -3827,7 +3838,8 @@
 					5,
 					0,
 					3,
-					3
+					3,
+					0
 				]
 			},
 			"recentRepositories": [
@@ -4055,6 +4067,7 @@
 					0,
 					0,
 					2,
+					0,
 					0,
 					0,
 					0,
@@ -4696,6 +4709,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -4706,9 +4720,9 @@
 			"name": "Sleepwf",
 			"url": "https://github.com/Games55k",
 			"avatar": "https://avatars.githubusercontent.com/u/147263461?u=35b1d268426864d039b750d1ad80785e5f4df4ea&v=4",
-			"latestDayContributions": 1,
-			"recentContributions": 28,
-			"totalContributions": 497,
+			"latestDayContributions": 10,
+			"recentContributions": 34,
+			"totalContributions": 511,
 			"calendar": {
 				"start": "2025-12-14",
 				"counts": [
@@ -5045,7 +5059,7 @@
 					10,
 					2,
 					22,
-					20,
+					24,
 					20,
 					9,
 					8,
@@ -5076,38 +5090,39 @@
 					9,
 					1,
 					1,
-					1
+					1,
+					10
 				]
 			},
 			"recentRepositories": [
 				{
-					"name": "antigravity-lantern-fair",
-					"nameWithOwner": "Games55k/antigravity-lantern-fair",
-					"url": "https://github.com/Games55k/antigravity-lantern-fair",
-					"pushedAt": "2026-12-14T08:34:21Z",
-					"stars": 2,
+					"name": "Aion",
+					"nameWithOwner": "Games55k/Aion",
+					"url": "https://github.com/Games55k/Aion",
+					"pushedAt": "2026-12-15T13:18:47Z",
+					"stars": 7,
 					"language": {
-						"name": "JavaScript",
-						"color": "#f1e05a"
+						"name": "Go",
+						"color": "#00ADD8"
 					}
 				},
 				{
 					"name": "Games55k",
 					"nameWithOwner": "Games55k/Games55k",
 					"url": "https://github.com/Games55k/Games55k",
-					"pushedAt": "2026-12-14T06:09:52Z",
+					"pushedAt": "2026-12-15T04:39:18Z",
 					"stars": 1,
 					"language": null
 				},
 				{
-					"name": "Aion",
-					"nameWithOwner": "Games55k/Aion",
-					"url": "https://github.com/Games55k/Aion",
-					"pushedAt": "2026-12-10T06:43:27Z",
-					"stars": 7,
+					"name": "antigravity-lantern-fair",
+					"nameWithOwner": "Games55k/antigravity-lantern-fair",
+					"url": "https://github.com/Games55k/antigravity-lantern-fair",
+					"pushedAt": "2026-12-14T09:36:45Z",
+					"stars": 5,
 					"language": {
-						"name": "Go",
-						"color": "#00ADD8"
+						"name": "JavaScript",
+						"color": "#f1e05a"
 					}
 				},
 				{
@@ -5128,9 +5143,9 @@
 			"name": "vow",
 			"url": "https://github.com/vow0328",
 			"avatar": "https://avatars.githubusercontent.com/u/150256185?u=0abc9b3a834ae0382b59ec496c9d2745111899e2&v=4",
-			"latestDayContributions": 0,
-			"recentContributions": 4,
-			"totalContributions": 130,
+			"latestDayContributions": 2,
+			"recentContributions": 5,
+			"totalContributions": 132,
 			"calendar": {
 				"start": "2025-12-14",
 				"counts": [
@@ -5498,7 +5513,8 @@
 					0,
 					0,
 					0,
-					0
+					0,
+					2
 				]
 			},
 			"recentRepositories": [
@@ -5506,7 +5522,7 @@
 					"name": "vow0328.github.io",
 					"nameWithOwner": "vow0328/vow0328.github.io",
 					"url": "https://github.com/vow0328/vow0328.github.io",
-					"pushedAt": "2026-12-09T15:44:40Z",
+					"pushedAt": "2026-12-14T14:38:27Z",
 					"stars": 1,
 					"language": {
 						"name": "HTML",
@@ -5545,7 +5561,7 @@
 					"nameWithOwner": "vow0328/Time-scheduling-file",
 					"url": "https://github.com/vow0328/Time-scheduling-file",
 					"pushedAt": "2025-04-22T14:24:25Z",
-					"stars": 0,
+					"stars": 1,
 					"language": {
 						"name": "C",
 						"color": "#555555"
@@ -5558,9 +5574,9 @@
 			"name": "Dang Wenliang",
 			"url": "https://github.com/fookwood",
 			"avatar": "https://avatars.githubusercontent.com/u/985055?u=597eaa2e27bef30fd8e7e70d17423cbe84258856&v=4",
-			"latestDayContributions": 0,
-			"recentContributions": 0,
-			"totalContributions": 52,
+			"latestDayContributions": 1,
+			"recentContributions": 1,
+			"totalContributions": 53,
 			"calendar": {
 				"start": "2025-12-14",
 				"counts": [
@@ -5928,7 +5944,8 @@
 					0,
 					0,
 					0,
-					0
+					0,
+					1
 				]
 			},
 			"recentRepositories": [
@@ -5988,9 +6005,9 @@
 			"name": "GlassSky01",
 			"url": "https://github.com/GlassSky01",
 			"avatar": "https://avatars.githubusercontent.com/u/201572934?u=dec0c2f57344b965fbd8c656dfc3d40ef3fd9e4b&v=4",
-			"latestDayContributions": 4,
-			"recentContributions": 9,
-			"totalContributions": 97,
+			"latestDayContributions": 5,
+			"recentContributions": 14,
+			"totalContributions": 102,
 			"calendar": {
 				"start": "2025-12-14",
 				"counts": [
@@ -6358,7 +6375,8 @@
 					0,
 					0,
 					5,
-					4
+					4,
+					5
 				]
 			},
 			"recentRepositories": [
@@ -6366,7 +6384,7 @@
 					"name": "RPGStoryViewer",
 					"nameWithOwner": "GlassSky01/RPGStoryViewer",
 					"url": "https://github.com/GlassSky01/RPGStoryViewer",
-					"pushedAt": "2026-12-14T07:04:17Z",
+					"pushedAt": "2026-12-15T13:36:44Z",
 					"stars": 0,
 					"language": {
 						"name": "Python",
@@ -6402,9 +6420,9 @@
 			"name": "Dogxi",
 			"url": "https://github.com/dogxii",
 			"avatar": "https://avatars.githubusercontent.com/u/106546046?u=5475e1257bd9419cb6f1e8d020a49940ed39f8be&v=4",
-			"latestDayContributions": 31,
-			"recentContributions": 334,
-			"totalContributions": 5467,
+			"latestDayContributions": 32,
+			"recentContributions": 268,
+			"totalContributions": 5500,
 			"calendar": {
 				"start": "2025-12-14",
 				"counts": [
@@ -6770,9 +6788,10 @@
 					51,
 					58,
 					39,
-					46,
+					47,
 					10,
-					31
+					31,
+					32
 				]
 			},
 			"recentRepositories": [
@@ -6780,7 +6799,7 @@
 					"name": "dogxii",
 					"nameWithOwner": "dogxii/dogxii",
 					"url": "https://github.com/dogxii/dogxii",
-					"pushedAt": "2026-12-14T03:16:53Z",
+					"pushedAt": "2026-12-14T20:25:39Z",
 					"stars": 3,
 					"language": null
 				},
@@ -7205,6 +7224,7 @@
 					0,
 					0,
 					5,
+					0,
 					0
 				]
 			},
@@ -7255,6 +7275,7 @@
 			"calendar": {
 				"start": "2025-12-14",
 				"counts": [
+					0,
 					0,
 					0,
 					0,
@@ -8052,6 +8073,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -8107,9 +8129,9 @@
 			"name": "柒水浩",
 			"url": "https://github.com/555TT",
 			"avatar": "https://avatars.githubusercontent.com/u/119293485?u=e274b9ce1c0320b0b61c57ac1cac2177c5cccc34&v=4",
-			"latestDayContributions": 0,
-			"recentContributions": 0,
-			"totalContributions": 21,
+			"latestDayContributions": 2,
+			"recentContributions": 2,
+			"totalContributions": 23,
 			"calendar": {
 				"start": "2025-12-14",
 				"counts": [
@@ -8477,7 +8499,8 @@
 					0,
 					0,
 					0,
-					0
+					0,
+					2
 				]
 			},
 			"recentRepositories": [
@@ -8485,7 +8508,7 @@
 					"name": "hao-nft",
 					"nameWithOwner": "555TT/hao-nft",
 					"url": "https://github.com/555TT/hao-nft",
-					"pushedAt": "2026-12-13T13:54:12Z",
+					"pushedAt": "2026-12-14T15:15:35Z",
 					"stars": 0,
 					"language": {
 						"name": "Go",
@@ -8913,6 +8936,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -8982,6 +9006,7 @@
 			"calendar": {
 				"start": "2025-12-14",
 				"counts": [
+					0,
 					0,
 					0,
 					0,
@@ -9773,6 +9798,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -9806,7 +9832,7 @@
 			"name": "Meteor_Z",
 			"url": "https://github.com/Meteor-Z",
 			"avatar": "https://avatars.githubusercontent.com/u/29045019?u=b3db759a89953ff9fa9ec83be6526d7211596407&v=4",
-			"latestDayContributions": 10,
+			"latestDayContributions": 0,
 			"recentContributions": 12,
 			"totalContributions": 378,
 			"calendar": {
@@ -10176,7 +10202,8 @@
 					0,
 					0,
 					0,
-					10
+					10,
+					0
 				]
 			},
 			"recentRepositories": [
@@ -10239,7 +10266,7 @@
 			"name": null,
 			"url": "https://github.com/123508",
 			"avatar": "https://avatars.githubusercontent.com/u/47135770?v=4",
-			"latestDayContributions": 4,
+			"latestDayContributions": 0,
 			"recentContributions": 10,
 			"totalContributions": 98,
 			"calendar": {
@@ -10609,7 +10636,8 @@
 					0,
 					4,
 					0,
-					4
+					4,
+					0
 				]
 			},
 			"recentRepositories": [
@@ -10617,7 +10645,7 @@
 					"name": "123508",
 					"nameWithOwner": "123508/123508",
 					"url": "https://github.com/123508/123508",
-					"pushedAt": "2026-12-13T13:03:00Z",
+					"pushedAt": "2026-12-14T13:44:50Z",
 					"stars": 0,
 					"language": null
 				},
@@ -11031,6 +11059,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -11075,9 +11104,9 @@
 			"name": "Benign X",
 			"url": "https://github.com/W-Mai",
 			"avatar": "https://avatars.githubusercontent.com/u/24841247?u=1b0f86ed28d4873b74f48e9f1e3978345ed68569&v=4",
-			"latestDayContributions": 69,
-			"recentContributions": 597,
-			"totalContributions": 13533,
+			"latestDayContributions": 40,
+			"recentContributions": 511,
+			"totalContributions": 13580,
 			"calendar": {
 				"start": "2025-12-14",
 				"counts": [
@@ -11442,13 +11471,47 @@
 					133,
 					165,
 					111,
-					53,
+					60,
 					27,
 					39,
-					69
+					69,
+					40
 				]
 			},
 			"recentRepositories": [
+				{
+					"name": "P0NIC",
+					"nameWithOwner": "W-Mai/P0NIC",
+					"url": "https://github.com/W-Mai/P0NIC",
+					"pushedAt": "2026-12-15T14:19:56Z",
+					"stars": 1,
+					"language": {
+						"name": "Rust",
+						"color": "#dea584"
+					}
+				},
+				{
+					"name": "homebrew-cellar",
+					"nameWithOwner": "W-Mai/homebrew-cellar",
+					"url": "https://github.com/W-Mai/homebrew-cellar",
+					"pushedAt": "2026-12-15T13:50:55Z",
+					"stars": 0,
+					"language": {
+						"name": "Ruby",
+						"color": "#701516"
+					}
+				},
+				{
+					"name": "atman",
+					"nameWithOwner": "W-Mai/atman",
+					"url": "https://github.com/W-Mai/atman",
+					"pushedAt": "2026-12-15T11:56:59Z",
+					"stars": 15,
+					"language": {
+						"name": "Rust",
+						"color": "#dea584"
+					}
+				},
 				{
 					"name": "mirui-examples",
 					"nameWithOwner": "W-Mai/mirui-examples",
@@ -11461,43 +11524,10 @@
 					}
 				},
 				{
-					"name": "P0NIC",
-					"nameWithOwner": "W-Mai/P0NIC",
-					"url": "https://github.com/W-Mai/P0NIC",
-					"pushedAt": "2026-12-14T05:22:16Z",
-					"stars": 1,
-					"language": {
-						"name": "Rust",
-						"color": "#dea584"
-					}
-				},
-				{
 					"name": "reflow",
 					"nameWithOwner": "W-Mai/reflow",
 					"url": "https://github.com/W-Mai/reflow",
 					"pushedAt": "2026-12-14T04:06:35Z",
-					"stars": 0,
-					"language": {
-						"name": "Rust",
-						"color": "#dea584"
-					}
-				},
-				{
-					"name": "palinode",
-					"nameWithOwner": "W-Mai/palinode",
-					"url": "https://github.com/W-Mai/palinode",
-					"pushedAt": "2026-12-14T01:49:51Z",
-					"stars": 0,
-					"language": {
-						"name": "Rust",
-						"color": "#dea584"
-					}
-				},
-				{
-					"name": "the-other-knock",
-					"nameWithOwner": "W-Mai/the-other-knock",
-					"url": "https://github.com/W-Mai/the-other-knock",
-					"pushedAt": "2026-12-14T01:49:47Z",
 					"stars": 0,
 					"language": {
 						"name": "Rust",
@@ -11511,9 +11541,9 @@
 			"name": "z1zhang",
 			"url": "https://github.com/z1zhang",
 			"avatar": "https://avatars.githubusercontent.com/u/66931047?u=7a7a722a35ed21a86235f854a879bf109a0e422a&v=4",
-			"latestDayContributions": 1,
-			"recentContributions": 1,
-			"totalContributions": 132,
+			"latestDayContributions": 21,
+			"recentContributions": 22,
+			"totalContributions": 153,
 			"calendar": {
 				"start": "2025-12-14",
 				"counts": [
@@ -11881,7 +11911,8 @@
 					0,
 					0,
 					0,
-					1
+					1,
+					21
 				]
 			},
 			"recentRepositories": [
@@ -11944,9 +11975,9 @@
 			"name": "TianLun Song",
 			"url": "https://github.com/songtianlun",
 			"avatar": "https://avatars.githubusercontent.com/u/31945314?u=c61aa712e2d45e56ff532f023479096a61a3e8a9&v=4",
-			"latestDayContributions": 2,
-			"recentContributions": 47,
-			"totalContributions": 2798,
+			"latestDayContributions": 11,
+			"recentContributions": 49,
+			"totalContributions": 2809,
 			"calendar": {
 				"start": "2025-12-14",
 				"counts": [
@@ -12314,7 +12345,8 @@
 					9,
 					12,
 					0,
-					2
+					2,
+					11
 				]
 			},
 			"recentRepositories": [
@@ -12322,11 +12354,22 @@
 					"name": "selfhost-hub",
 					"nameWithOwner": "songtianlun/selfhost-hub",
 					"url": "https://github.com/songtianlun/selfhost-hub",
-					"pushedAt": "2026-12-14T03:27:46Z",
+					"pushedAt": "2026-12-15T00:31:19Z",
 					"stars": 144,
 					"language": {
 						"name": "Astro",
 						"color": "#ff5a03"
+					}
+				},
+				{
+					"name": "rain-wallpaper",
+					"nameWithOwner": "songtianlun/rain-wallpaper",
+					"url": "https://github.com/songtianlun/rain-wallpaper",
+					"pushedAt": "2026-12-14T12:28:27Z",
+					"stars": 0,
+					"language": {
+						"name": "JavaScript",
+						"color": "#f1e05a"
 					}
 				},
 				{
@@ -12353,17 +12396,6 @@
 					"nameWithOwner": "songtianlun/mealcraft",
 					"url": "https://github.com/songtianlun/mealcraft",
 					"pushedAt": "2026-12-10T10:22:22Z",
-					"stars": 0,
-					"language": {
-						"name": "TypeScript",
-						"color": "#3178c6"
-					}
-				},
-				{
-					"name": "AgentPort",
-					"nameWithOwner": "songtianlun/AgentPort",
-					"url": "https://github.com/songtianlun/AgentPort",
-					"pushedAt": "2026-11-27T08:09:25Z",
 					"stars": 0,
 					"language": {
 						"name": "TypeScript",
@@ -12628,6 +12660,7 @@
 					0,
 					0,
 					1,
+					0,
 					0,
 					0,
 					0,
@@ -13174,6 +13207,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -13585,6 +13619,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -13593,7 +13628,7 @@
 					"name": "yin-bo-Final",
 					"nameWithOwner": "yin-bo-Final/yin-bo-Final",
 					"url": "https://github.com/yin-bo-Final/yin-bo-Final",
-					"pushedAt": "2026-12-13T11:28:17Z",
+					"pushedAt": "2026-12-14T12:12:55Z",
 					"stars": 2,
 					"language": null
 				},
@@ -13654,6 +13689,7 @@
 			"calendar": {
 				"start": "2025-12-14",
 				"counts": [
+					0,
 					0,
 					0,
 					0,
@@ -14398,6 +14434,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -14794,6 +14831,7 @@
 					0,
 					0,
 					1,
+					0,
 					0,
 					0,
 					0,
@@ -15239,6 +15277,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -15426,6 +15465,7 @@
 					0,
 					0,
 					5,
+					0,
 					0,
 					0,
 					0,
@@ -16102,6 +16142,7 @@
 					2,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -16535,6 +16576,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -16950,6 +16992,7 @@
 					0,
 					1,
 					2,
+					0,
 					0,
 					0,
 					0,
@@ -17392,6 +17435,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -17420,6 +17464,7 @@
 			"calendar": {
 				"start": "2025-12-14",
 				"counts": [
+					0,
 					0,
 					0,
 					0,
@@ -17828,7 +17873,7 @@
 			"url": "https://github.com/tiki-47",
 			"avatar": "https://avatars.githubusercontent.com/u/95457577?v=4",
 			"latestDayContributions": 0,
-			"recentContributions": 1,
+			"recentContributions": 0,
 			"totalContributions": 5,
 			"calendar": {
 				"start": "2025-12-14",
@@ -18197,6 +18242,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -18260,6 +18306,7 @@
 			"calendar": {
 				"start": "2025-12-14",
 				"counts": [
+					0,
 					0,
 					0,
 					0,
@@ -19027,6 +19074,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -19043,6 +19091,7 @@
 			"calendar": {
 				"start": "2025-12-14",
 				"counts": [
+					0,
 					0,
 					0,
 					0,
@@ -19837,6 +19886,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -19845,7 +19895,7 @@
 					"name": "mengshenxiaotian",
 					"nameWithOwner": "MsXiaoTian-Gamer/mengshenxiaotian",
 					"url": "https://github.com/MsXiaoTian-Gamer/mengshenxiaotian",
-					"pushedAt": "2026-12-14T08:37:22Z",
+					"pushedAt": "2026-12-14T15:16:58Z",
 					"stars": 1,
 					"language": {
 						"name": "TypeScript",
@@ -19856,7 +19906,7 @@
 					"name": "AutoRemote",
 					"nameWithOwner": "MsXiaoTian-Gamer/AutoRemote",
 					"url": "https://github.com/MsXiaoTian-Gamer/AutoRemote",
-					"pushedAt": "2026-12-13T12:34:05Z",
+					"pushedAt": "2026-12-14T13:16:21Z",
 					"stars": 0,
 					"language": null
 				},
@@ -20210,6 +20260,7 @@
 					0,
 					0,
 					2,
+					0,
 					0,
 					0,
 					0,
@@ -20681,6 +20732,7 @@
 					2,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -20981,6 +21033,7 @@
 					0,
 					0,
 					1,
+					0,
 					0,
 					0,
 					0,
@@ -21550,6 +21603,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -21983,6 +22037,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -21992,7 +22047,7 @@
 					"nameWithOwner": "ljcjclljc/Waiting",
 					"url": "https://github.com/ljcjclljc/Waiting",
 					"pushedAt": "2026-09-24T04:51:19Z",
-					"stars": 4,
+					"stars": 5,
 					"language": {
 						"name": "C++",
 						"color": "#f34b7d"
@@ -22405,6 +22460,7 @@
 					0,
 					0,
 					0,
+					0,
 					0
 				]
 			},
@@ -22471,9 +22527,9 @@
 			"name": "张晨曦",
 			"url": "https://github.com/zcx-666666-zcx",
 			"avatar": "https://avatars.githubusercontent.com/u/208161518?u=6b294b7862a3ec7450f5e7f437c090c630546351&v=4",
-			"latestDayContributions": 1,
-			"recentContributions": 11,
-			"totalContributions": 1614,
+			"latestDayContributions": 6,
+			"recentContributions": 16,
+			"totalContributions": 1620,
 			"calendar": {
 				"start": "2025-12-14",
 				"counts": [
@@ -22841,7 +22897,8 @@
 					1,
 					1,
 					1,
-					1
+					1,
+					6
 				]
 			},
 			"recentRepositories": [
@@ -22849,11 +22906,22 @@
 					"name": "zcx-666666-zcx.github.io",
 					"nameWithOwner": "zcx-666666-zcx/zcx-666666-zcx.github.io",
 					"url": "https://github.com/zcx-666666-zcx/zcx-666666-zcx.github.io",
-					"pushedAt": "2026-12-14T04:52:11Z",
+					"pushedAt": "2026-12-14T15:29:33Z",
 					"stars": 0,
 					"language": {
 						"name": "HTML",
 						"color": "#e34c26"
+					}
+				},
+				{
+					"name": "q-group-monitoring-tool-open",
+					"nameWithOwner": "zcx-666666-zcx/q-group-monitoring-tool-open",
+					"url": "https://github.com/zcx-666666-zcx/q-group-monitoring-tool-open",
+					"pushedAt": "2026-12-14T11:47:35Z",
+					"stars": 0,
+					"language": {
+						"name": "Python",
+						"color": "#3572A5"
 					}
 				},
 				{
@@ -22887,17 +22955,6 @@
 					"language": {
 						"name": "Astro",
 						"color": "#ff5a03"
-					}
-				},
-				{
-					"name": "llm-pptx",
-					"nameWithOwner": "zcx-666666-zcx/llm-pptx",
-					"url": "https://github.com/zcx-666666-zcx/llm-pptx",
-					"pushedAt": "2026-10-17T19:21:31Z",
-					"stars": 0,
-					"language": {
-						"name": "JavaScript",
-						"color": "#f1e05a"
 					}
 				}
 			]
@@ -23220,6 +23277,7 @@
 					0,
 					5,
 					1,
+					0,
 					0,
 					0,
 					0,
