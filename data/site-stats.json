@@ -1,14 +1,14 @@
 {
 	"schemaVersion": 2,
-	"generatedAt": "2026-12-16T08:58:51.245Z",
+	"generatedAt": "2026-12-17T01:02:18.729Z",
 	"range": {
-		"from": "2026-11-16",
-		"to": "2026-12-16",
+		"from": "2026-11-17",
+		"to": "2026-12-17",
 		"days": 30
 	},
 	"hostname": "zzuli.dev",
-	"visits": 60,
-	"pageViews": 360,
+	"visits": 70,
+	"pageViews": 370,
 	"excludeBots": true,
 	"source": "cloudflare-web-analytics:rumPageloadEventsAdaptiveGroups",
 	"available": true
