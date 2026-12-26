@@ -1,9 +1,9 @@
 {
 	"schemaVersion": 2,
-	"generatedAt": "2026-12-25T23:32:55.768Z",
+	"generatedAt": "2026-12-26T23:00:21.717Z",
 	"range": {
-		"from": "2026-11-25",
-		"to": "2026-12-25",
+		"from": "2026-11-26",
+		"to": "2026-12-26",
 		"days": 30
 	},
 	"hostname": "zzuli.dev",
