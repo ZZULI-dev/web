@@ -38,7 +38,7 @@ https://zzuli.dev
 
 - [Hello CTF - CTF 入门教程](https://github.com/ProbiusOfficial/Hello-CTF): 免费开源的 CTF 入门教程，致力于 CTF 和网络安全的开源生态。 (@ProbiusOfficial · Other)
 
-- [DevBeginner Doc - 编程入门文档](https://github.com/FrexCheat/DevBeginner-Doc): 面向编程初学者的帮助文档。 (@FrexCheat · Other)
+- [DevBeginner Doc - 编程入门文档](https://github.com/AInnovLab-ZZULI/DevBeginner-Doc): 面向编程初学者的帮助文档。 (@FrexCheat · Other)
 
 - [4-328 Learning In ZZULI - 大学学习记录](https://github.com/huiyinian/4-328Learnging-InZzuli): 记录 2018 级物联网工程宿舍的大学学习历程。 (@huiyinian · Other)
 
